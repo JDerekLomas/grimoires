@@ -1,0 +1,60 @@
+name: "🔮 Contribute a Spell"
+description: Share a prompt that works
+title: "[SPELL] "
+labels: ["spell"]
+body:
+  - type: dropdown
+    id: grimoire
+    attributes:
+      label: Grimoire
+      description: Which spellbook does this belong to?
+      options:
+        - "🜍 Image Alchemy (visual generation)"
+        - "🜔 Code Familiar (software/coding)"
+        - "🜁 Voice Invocation (audio/speech)"
+        - "🜄 Video Scrying (motion/video)"
+        - "📜 Other (new grimoire needed)"
+    validations:
+      required: true
+
+  - type: input
+    id: tool
+    attributes:
+      label: Tool
+      description: Which AI tool is this for?
+      placeholder: "e.g., Midjourney, Claude Code, ElevenLabs, Runway"
+    validations:
+      required: true
+
+  - type: textarea
+    id: outcome
+    attributes:
+      label: What it summons
+      description: What does this prompt produce?
+      placeholder: "Photorealistic product shots with consistent lighting..."
+    validations:
+      required: true
+
+  - type: textarea
+    id: incantation
+    attributes:
+      label: The incantation
+      description: The exact prompt text
+      placeholder: "Paste your prompt here..."
+      render: markdown
+    validations:
+      required: true
+
+  - type: textarea
+    id: example
+    attributes:
+      label: Example output
+      description: Link to an image, paste text output, or describe what you got
+      placeholder: "You can drag images here or paste links..."
+
+  - type: textarea
+    id: notes
+    attributes:
+      label: Notes
+      description: Any tips, variations, or context
+      placeholder: "Works best with temperature 0.7..."
